@@ -1,0 +1,27 @@
+# IOC device settings, YAML -- Irradiation Cryostat
+# With exception of 'general', each top level key defines a new ioc for that device
+general:
+  prefix: TGT:IRRAD
+  log_dir: 'logs'   # path of logs directory
+  epics_addr_list: '127.255.255.255'  # Set to the broadcast address of the network the IOCs serve
+  delay: 0.5
+ioc_load:
+  module: 'devices.instruments.ioc_load'
+  timeout: 2
+  delay: 2
+  channels: []
+# Add device IOCs below. Example (see devices/instruments for available drivers):
+#pfeiffer-26x_1:
+#  module: 'devices.instruments.tpg_26x'
+#  autostart: True
+#  ip: '192.168.1.100'
+#  port: '1001'
+#  timeout: 2
+#  delay: 5
+#  channels:
+#    - Supply_PI
+#  records:
+#    Supply_PI:
+#      DESC: 'Supply Pressure'
+#      PREC: 2
+#      EGU: 'mbar'
