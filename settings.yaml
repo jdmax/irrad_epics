@@ -10,7 +10,7 @@ ioc_load:
   timeout: 2
   delay: 2
   channels: []
-# Add device IOCs below. Example (see devices/instruments for available drivers):
+# Add device IOCs below. Every driver has an example entry in core/devices/instruments/examples/:
 #pfeiffer-26x_1:
 #  module: 'devices.instruments.tpg_26x'
 #  autostart: True

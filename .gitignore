@@ -1,7 +1,8 @@
 __pycache__/
 *.py[cod]
-*.pyo
-.claude/
-archive/
+venv/
+.venv/
 logs/
+archive/
 last.yaml
+.claude/
